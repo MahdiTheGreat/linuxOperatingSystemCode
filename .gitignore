@@ -1,0 +1,14 @@
+# Vim swap files
+*.swp
+*.swo
+*.swn
+*.swm
+.*.swp
+
+# Compiled object and kernel files (optional for future builds)
+# *.o
+# *.ko
+
+# OS generated files
+.DS_Store
+Thumbs.db

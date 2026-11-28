@@ -1,0 +1,1 @@
+cmd_/home/mahdi/Desktop/oslab3ll/lltest2.ko := ld -r -m elf_x86_64  -z max-page-size=0x200000 -T ./scripts/module-common.lds  --build-id  -o /home/mahdi/Desktop/oslab3ll/lltest2.ko /home/mahdi/Desktop/oslab3ll/lltest2.o /home/mahdi/Desktop/oslab3ll/lltest2.mod.o ;  true
